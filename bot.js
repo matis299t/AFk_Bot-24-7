@@ -2,7 +2,7 @@ const mineflayer = require('mineflayer');
 
 function createBot() {
     const bot = mineflayer.createBot({
-        host: '1Ilusion.aternos.me:12840', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
+        host: '1Ilusion.aternos.me', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 12840,                // Puerto predeterminado de Minecraft
         username: 'Bot_24/7',    // Nombre genérico del bot/NPC dentro del juego
         version: false              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
