@@ -5,7 +5,7 @@ function createBot() {
         host: '1Ilusion.aternos.me', // IP de tu servidor
         port: 12840,                 // Puerto de tu servidor
         username: 'Bot_24_7',        // Sin "/" porque Minecraft no lo permite en nombres
-        version: '1.21.4'            // Versión fija para evitar el error "No data available for version 26.3"
+        version: '26.3'            // Versión fija para evitar el error "No data available for version 26.3"
     });
 
     let afkInterval = null;
